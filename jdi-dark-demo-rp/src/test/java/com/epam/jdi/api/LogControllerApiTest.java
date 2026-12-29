@@ -54,17 +54,6 @@ public class LogControllerApiTest extends InitTests {
     }
 
     /**
-     * Get log by UUID
-     */
-    @Ignore
-    @Test
-    public void getLogByUuidUsingGETTest() {
-        // TODO: add call parameters and test validations
-        RestResponse resp = LogControllerApi.getLogByUuidUsingGET.call();
-        resp.isOk();
-    }
-
-    /**
      * Get log by ID
      */
     @Ignore

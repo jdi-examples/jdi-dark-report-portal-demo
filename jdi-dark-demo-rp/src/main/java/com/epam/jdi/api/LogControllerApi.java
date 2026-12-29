@@ -56,16 +56,6 @@ public class LogControllerApi {
     public static RestDataMethod<OperationCompletionRS> deleteLogUsingDELETE;
 
     /**
-     * Get log by UUID
-     *
-     * @param logId /path/ logId (required)
-     * @param projectName /path/ projectName (required)
-     * @return LogResource
-     */
-    @GET("/v1/{projectName}/log/uuid/{logId}")
-    public static RestDataMethod<LogResource> getLogByUuidUsingGET;
-
-    /**
      * Get log by ID
      *
      * @param logId /path/ logId (required)
